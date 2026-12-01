@@ -101,7 +101,7 @@ jobs:
 
       - name: Install pnpm
         if: steps.publication-policy.outputs.publishable == 'true' && steps.version-check.outputs.changed == 'true'
-        uses: pnpm/action-setup@v6.1.0
+        uses: pnpm/action-setup@v6.1.1
         with:
           version: 11.1.3
 
