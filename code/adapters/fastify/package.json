@@ -46,7 +46,7 @@
   "devDependencies": {
     "@jfrz38/adaptive-admission-node": "workspace:*",
     "@jfrz38/pid-controller-shared": "workspace:*",
-    "fastify": "5.12.8",
+    "fastify": "5.12.10",
     "tsup": "9.0.0"
   },
   "repository": {
